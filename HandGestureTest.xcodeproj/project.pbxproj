@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A2E7079B26286BD1008B9DBA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E7079A26286BD1008B9DBA /* AppDelegate.swift */; };
+		A2E7079D26286BD1008B9DBA /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E7079C26286BD1008B9DBA /* SceneDelegate.swift */; };
+		A2E7079F26286BD1008B9DBA /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E7079E26286BD1008B9DBA /* ViewController.swift */; };
+		A2E707A226286BD1008B9DBA /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A2E707A026286BD1008B9DBA /* Main.storyboard */; };
+		A2E707A426286BD4008B9DBA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2E707A326286BD4008B9DBA /* Assets.xcassets */; };
+		A2E707A726286BD4008B9DBA /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A2E707A526286BD4008B9DBA /* LaunchScreen.storyboard */; };
+		A2E707B226286BD5008B9DBA /* HandGestureTestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E707B126286BD5008B9DBA /* HandGestureTestTests.swift */; };
+		A2E707BD26286BD5008B9DBA /* HandGestureTestUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E707BC26286BD5008B9DBA /* HandGestureTestUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A2E707AE26286BD5008B9DBA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2E7078F26286BD1008B9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2E7079626286BD1008B9DBA;
+			remoteInfo = HandGestureTest;
+		};
+		A2E707B926286BD5008B9DBA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2E7078F26286BD1008B9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2E7079626286BD1008B9DBA;
+			remoteInfo = HandGestureTest;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A2E7079726286BD1008B9DBA /* HandGestureTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HandGestureTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2E7079A26286BD1008B9DBA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A2E7079C26286BD1008B9DBA /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A2E7079E26286BD1008B9DBA /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		A2E707A126286BD1008B9DBA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		A2E707A326286BD4008B9DBA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2E707A626286BD4008B9DBA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A2E707A826286BD4008B9DBA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2E707AD26286BD5008B9DBA /* HandGestureTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HandGestureTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2E707B126286BD5008B9DBA /* HandGestureTestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGestureTestTests.swift; sourceTree = "<group>"; };
+		A2E707B326286BD5008B9DBA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2E707B826286BD5008B9DBA /* HandGestureTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HandGestureTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2E707BC26286BD5008B9DBA /* HandGestureTestUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGestureTestUITests.swift; sourceTree = "<group>"; };
+		A2E707BE26286BD5008B9DBA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A2E7079426286BD1008B9DBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E707AA26286BD5008B9DBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E707B526286BD5008B9DBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A2E7078E26286BD1008B9DBA = {
+			isa = PBXGroup;
+			children = (
+				A2E7079926286BD1008B9DBA /* HandGestureTest */,
+				A2E707B026286BD5008B9DBA /* HandGestureTestTests */,
+				A2E707BB26286BD5008B9DBA /* HandGestureTestUITests */,
+				A2E7079826286BD1008B9DBA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2E7079826286BD1008B9DBA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2E7079726286BD1008B9DBA /* HandGestureTest.app */,
+				A2E707AD26286BD5008B9DBA /* HandGestureTestTests.xctest */,
+				A2E707B826286BD5008B9DBA /* HandGestureTestUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A2E7079926286BD1008B9DBA /* HandGestureTest */ = {
+			isa = PBXGroup;
+			children = (
+				A2E7079A26286BD1008B9DBA /* AppDelegate.swift */,
+				A2E7079C26286BD1008B9DBA /* SceneDelegate.swift */,
+				A2E7079E26286BD1008B9DBA /* ViewController.swift */,
+				A2E707A026286BD1008B9DBA /* Main.storyboard */,
+				A2E707A326286BD4008B9DBA /* Assets.xcassets */,
+				A2E707A526286BD4008B9DBA /* LaunchScreen.storyboard */,
+				A2E707A826286BD4008B9DBA /* Info.plist */,
+			);
+			path = HandGestureTest;
+			sourceTree = "<group>";
+		};
+		A2E707B026286BD5008B9DBA /* HandGestureTestTests */ = {
+			isa = PBXGroup;
+			children = (
+				A2E707B126286BD5008B9DBA /* HandGestureTestTests.swift */,
+				A2E707B326286BD5008B9DBA /* Info.plist */,
+			);
+			path = HandGestureTestTests;
+			sourceTree = "<group>";
+		};
+		A2E707BB26286BD5008B9DBA /* HandGestureTestUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A2E707BC26286BD5008B9DBA /* HandGestureTestUITests.swift */,
+				A2E707BE26286BD5008B9DBA /* Info.plist */,
+			);
+			path = HandGestureTestUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A2E7079626286BD1008B9DBA /* HandGestureTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2E707C126286BD5008B9DBA /* Build configuration list for PBXNativeTarget "HandGestureTest" */;
+			buildPhases = (
+				A2E7079326286BD1008B9DBA /* Sources */,
+				A2E7079426286BD1008B9DBA /* Frameworks */,
+				A2E7079526286BD1008B9DBA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HandGestureTest;
+			productName = HandGestureTest;
+			productReference = A2E7079726286BD1008B9DBA /* HandGestureTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A2E707AC26286BD5008B9DBA /* HandGestureTestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2E707C426286BD5008B9DBA /* Build configuration list for PBXNativeTarget "HandGestureTestTests" */;
+			buildPhases = (
+				A2E707A926286BD5008B9DBA /* Sources */,
+				A2E707AA26286BD5008B9DBA /* Frameworks */,
+				A2E707AB26286BD5008B9DBA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2E707AF26286BD5008B9DBA /* PBXTargetDependency */,
+			);
+			name = HandGestureTestTests;
+			productName = HandGestureTestTests;
+			productReference = A2E707AD26286BD5008B9DBA /* HandGestureTestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A2E707B726286BD5008B9DBA /* HandGestureTestUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2E707C726286BD5008B9DBA /* Build configuration list for PBXNativeTarget "HandGestureTestUITests" */;
+			buildPhases = (
+				A2E707B426286BD5008B9DBA /* Sources */,
+				A2E707B526286BD5008B9DBA /* Frameworks */,
+				A2E707B626286BD5008B9DBA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2E707BA26286BD5008B9DBA /* PBXTargetDependency */,
+			);
+			name = HandGestureTestUITests;
+			productName = HandGestureTestUITests;
+			productReference = A2E707B826286BD5008B9DBA /* HandGestureTestUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2E7078F26286BD1008B9DBA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					A2E7079626286BD1008B9DBA = {
+						CreatedOnToolsVersion = 12.4;
+					};
+					A2E707AC26286BD5008B9DBA = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = A2E7079626286BD1008B9DBA;
+					};
+					A2E707B726286BD5008B9DBA = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = A2E7079626286BD1008B9DBA;
+					};
+				};
+			};
+			buildConfigurationList = A2E7079226286BD1008B9DBA /* Build configuration list for PBXProject "HandGestureTest" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A2E7078E26286BD1008B9DBA;
+			productRefGroup = A2E7079826286BD1008B9DBA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A2E7079626286BD1008B9DBA /* HandGestureTest */,
+				A2E707AC26286BD5008B9DBA /* HandGestureTestTests */,
+				A2E707B726286BD5008B9DBA /* HandGestureTestUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A2E7079526286BD1008B9DBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2E707A726286BD4008B9DBA /* LaunchScreen.storyboard in Resources */,
+				A2E707A426286BD4008B9DBA /* Assets.xcassets in Resources */,
+				A2E707A226286BD1008B9DBA /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E707AB26286BD5008B9DBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E707B626286BD5008B9DBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A2E7079326286BD1008B9DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2E7079F26286BD1008B9DBA /* ViewController.swift in Sources */,
+				A2E7079B26286BD1008B9DBA /* AppDelegate.swift in Sources */,
+				A2E7079D26286BD1008B9DBA /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E707A926286BD5008B9DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2E707B226286BD5008B9DBA /* HandGestureTestTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E707B426286BD5008B9DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2E707BD26286BD5008B9DBA /* HandGestureTestUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A2E707AF26286BD5008B9DBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2E7079626286BD1008B9DBA /* HandGestureTest */;
+			targetProxy = A2E707AE26286BD5008B9DBA /* PBXContainerItemProxy */;
+		};
+		A2E707BA26286BD5008B9DBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2E7079626286BD1008B9DBA /* HandGestureTest */;
+			targetProxy = A2E707B926286BD5008B9DBA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A2E707A026286BD1008B9DBA /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A2E707A126286BD1008B9DBA /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		A2E707A526286BD4008B9DBA /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A2E707A626286BD4008B9DBA /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A2E707BF26286BD5008B9DBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A2E707C026286BD5008B9DBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A2E707C226286BD5008B9DBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H9K66FV5KS;
+				INFOPLIST_FILE = HandGestureTest/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A2E707C326286BD5008B9DBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H9K66FV5KS;
+				INFOPLIST_FILE = HandGestureTest/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A2E707C526286BD5008B9DBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H9K66FV5KS;
+				INFOPLIST_FILE = HandGestureTestTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandGestureTest.app/HandGestureTest";
+			};
+			name = Debug;
+		};
+		A2E707C626286BD5008B9DBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H9K66FV5KS;
+				INFOPLIST_FILE = HandGestureTestTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandGestureTest.app/HandGestureTest";
+			};
+			name = Release;
+		};
+		A2E707C826286BD5008B9DBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H9K66FV5KS;
+				INFOPLIST_FILE = HandGestureTestUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HandGestureTest;
+			};
+			name = Debug;
+		};
+		A2E707C926286BD5008B9DBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H9K66FV5KS;
+				INFOPLIST_FILE = HandGestureTestUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HandGestureTest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A2E7079226286BD1008B9DBA /* Build configuration list for PBXProject "HandGestureTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2E707BF26286BD5008B9DBA /* Debug */,
+				A2E707C026286BD5008B9DBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2E707C126286BD5008B9DBA /* Build configuration list for PBXNativeTarget "HandGestureTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2E707C226286BD5008B9DBA /* Debug */,
+				A2E707C326286BD5008B9DBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2E707C426286BD5008B9DBA /* Build configuration list for PBXNativeTarget "HandGestureTestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2E707C526286BD5008B9DBA /* Debug */,
+				A2E707C626286BD5008B9DBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2E707C726286BD5008B9DBA /* Build configuration list for PBXNativeTarget "HandGestureTestUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2E707C826286BD5008B9DBA /* Debug */,
+				A2E707C926286BD5008B9DBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A2E7078F26286BD1008B9DBA /* Project object */;
+}
