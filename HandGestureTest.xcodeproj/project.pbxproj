@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A20037C22636A78A003C5AB3 /* opencv2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A20037C12636A78A003C5AB3 /* opencv2.framework */; };
+		A2E55F4F262FF755007321F0 /* OpenCVWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = A2E55F4E262FF755007321F0 /* OpenCVWrapper.mm */; };
 		A2E7079B26286BD1008B9DBA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E7079A26286BD1008B9DBA /* AppDelegate.swift */; };
 		A2E7079D26286BD1008B9DBA /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E7079C26286BD1008B9DBA /* SceneDelegate.swift */; };
 		A2E7079F26286BD1008B9DBA /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E7079E26286BD1008B9DBA /* ViewController.swift */; };
@@ -35,6 +37,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A20037C12636A78A003C5AB3 /* opencv2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = opencv2.framework; path = ../../../Downloads/opencv2.framework; sourceTree = "<group>"; };
+		A2E55F4C262FF755007321F0 /* HandGestureTest-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "HandGestureTest-Bridging-Header.h"; sourceTree = "<group>"; };
+		A2E55F4D262FF755007321F0 /* OpenCVWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenCVWrapper.h; sourceTree = "<group>"; };
+		A2E55F4E262FF755007321F0 /* OpenCVWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = OpenCVWrapper.mm; sourceTree = "<group>"; };
 		A2E7079726286BD1008B9DBA /* HandGestureTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HandGestureTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A2E7079A26286BD1008B9DBA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A2E7079C26286BD1008B9DBA /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -49,6 +55,7 @@
 		A2E707B826286BD5008B9DBA /* HandGestureTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HandGestureTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A2E707BC26286BD5008B9DBA /* HandGestureTestUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGestureTestUITests.swift; sourceTree = "<group>"; };
 		A2E707BE26286BD5008B9DBA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2E707CD2629C90D008B9DBA /* opencv2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = opencv2.framework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,6 +63,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A20037C22636A78A003C5AB3 /* opencv2.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,13 +84,25 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A20037C02636A78A003C5AB3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A20037C12636A78A003C5AB3 /* opencv2.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		A2E7078E26286BD1008B9DBA = {
 			isa = PBXGroup;
 			children = (
+				A2E55F4D262FF755007321F0 /* OpenCVWrapper.h */,
+				A2E55F4E262FF755007321F0 /* OpenCVWrapper.mm */,
 				A2E7079926286BD1008B9DBA /* HandGestureTest */,
 				A2E707B026286BD5008B9DBA /* HandGestureTestTests */,
 				A2E707BB26286BD5008B9DBA /* HandGestureTestUITests */,
 				A2E7079826286BD1008B9DBA /* Products */,
+				A2E55F4C262FF755007321F0 /* HandGestureTest-Bridging-Header.h */,
+				A20037C02636A78A003C5AB3 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -99,6 +119,7 @@
 		A2E7079926286BD1008B9DBA /* HandGestureTest */ = {
 			isa = PBXGroup;
 			children = (
+				A2E707CD2629C90D008B9DBA /* opencv2.framework */,
 				A2E7079A26286BD1008B9DBA /* AppDelegate.swift */,
 				A2E7079C26286BD1008B9DBA /* SceneDelegate.swift */,
 				A2E7079E26286BD1008B9DBA /* ViewController.swift */,
@@ -195,6 +216,7 @@
 				TargetAttributes = {
 					A2E7079626286BD1008B9DBA = {
 						CreatedOnToolsVersion = 12.4;
+						LastSwiftMigration = 1240;
 					};
 					A2E707AC26286BD5008B9DBA = {
 						CreatedOnToolsVersion = 12.4;
@@ -260,6 +282,7 @@
 			files = (
 				A2E7079F26286BD1008B9DBA /* ViewController.swift in Sources */,
 				A2E7079B26286BD1008B9DBA /* AppDelegate.swift in Sources */,
+				A2E55F4F262FF755007321F0 /* OpenCVWrapper.mm in Sources */,
 				A2E7079D26286BD1008B9DBA /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -436,8 +459,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = H9K66FV5KS;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/HandGestureTest",
+				);
 				INFOPLIST_FILE = HandGestureTest/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -445,6 +473,8 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "HandGestureTest-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -455,8 +485,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = H9K66FV5KS;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/HandGestureTest",
+				);
 				INFOPLIST_FILE = HandGestureTest/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -464,6 +499,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = Dale.HandGestureTest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "HandGestureTest-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
