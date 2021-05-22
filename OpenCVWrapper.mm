@@ -11,6 +11,7 @@
 #import <opencv2/imgcodecs/ios.h>
 #import <opencv2/Videoio.h>
 #import <opencv2/highgui/highgui_c.h>
+#import <opencv2/VideoCapture.h>
 //#import <opencv2/opencv.hpp>
 
 @implementation OpenCVWrapper
@@ -21,11 +22,18 @@
 +(UIImage *) makeGray:(UIImage *) image
 {
 //    cv::VideoCapture(0);
- //   cv::VideoCapture cap;
+    cv::VideoCapture cap;
     int deviceID = 0;
-    int apiID = cv::CAP_ANY;
+    int apiID = cv::CAP_DSHOW;
+    
+    cap.open(deviceID,apiID);
+    if (!cap.isOpened()) {
+        std::cerr << "ERROR! Unable to open camera\n";
+        return image;
+    }
     cv::Mat imageMat;
-    UIImageToMat(image, imageMat);
+    cap.read(imageMat);             // two choose one
+//    UIImageToMat(image, imageMat);  // two choose one
     if (imageMat.channels()==1) return image;
     cv::Mat grayMat;
     cv::Mat thresholdMat;
